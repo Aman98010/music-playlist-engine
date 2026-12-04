@@ -9,7 +9,7 @@ I'm doing it in three versions: singly linked, doubly linked and circular singly
 - [x] Singly linked playlist
 - [x] Doubly linked playlist
 - [x] Circular singly linked playlist
-- [ ] Report (diagrams, complexity table, comparison of the three)
+- [x] Report (diagrams, complexity table, comparison of the three)
 
 ## Folder layout
 
@@ -27,6 +27,7 @@ music-playlist-engine/
 ├── demo_singly.py
 ├── demo_doubly.py
 ├── demo_circular.py
+├── Music_Playlist_Engine_Report.pdf 
 └── README.md 
 ```
 
