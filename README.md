@@ -2,12 +2,12 @@
 
 DSA project where I build a music playlist manager out of linked lists, all written by hand in Python. No audio, no GUI, no database. "Playing" a song just means moving a `current` pointer along the list.
 
-I'm doing it in three versions: singly linked, doubly linked and circular singly linked. Only the first one is finished so far.
+I'm doing it in three versions: singly linked, doubly linked and circular singly linked. The first two are finished so far.
 
 ## What's done
 
 - [x] Singly linked playlist
-- [ ] Doubly linked playlist
+- [x] Doubly linked playlist
 - [ ] Circular singly linked playlist
 - [ ] Report (diagrams, complexity table, comparison of the three)
 
@@ -17,10 +17,13 @@ I'm doing it in three versions: singly linked, doubly linked and circular singly
 music-playlist-engine/
 ├── playlist_engine/
 │   ├── song.py                      # the Song class
-│   └── singly_linked_playlist.py    # node + singly linked playlist
+│   ├── singly_linked_playlist.py    # node + singly linked playlist
+│   └── doubly_linked_playlist.py    # node + doubly linked playlist
 ├── tests/
-│   └── test_singly_linked_playlist.py
+│   ├── test_singly_linked_playlist.py
+│   └── test_doubly_linked_playlist.py
 ├── demo_singly.py
+├── demo_doubly.py
 └── README.md
 ```
 
@@ -30,6 +33,7 @@ You only need Python 3.8 or newer, no installs.
 
 ```bash
 python demo_singly.py            # runs the A, B, C example from the spec
+python demo_doubly.py            # same example, with going backwards too
 python -m unittest discover -v   # runs the tests
 ```
 
