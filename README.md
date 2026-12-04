@@ -2,13 +2,13 @@
 
 DSA project where I build a music playlist manager out of linked lists, all written by hand in Python. No audio, no GUI, no database. "Playing" a song just means moving a `current` pointer along the list.
 
-I'm doing it in three versions: singly linked, doubly linked and circular singly linked. The first two are finished so far.
+I'm doing it in three versions: singly linked, doubly linked and circular singly linked. All three playlists are finished.
 
 ## What's done
 
 - [x] Singly linked playlist
 - [x] Doubly linked playlist
-- [ ] Circular singly linked playlist
+- [x] Circular singly linked playlist
 - [ ] Report (diagrams, complexity table, comparison of the three)
 
 ## Folder layout
@@ -16,15 +16,18 @@ I'm doing it in three versions: singly linked, doubly linked and circular singly
 ```
 music-playlist-engine/
 ├── playlist_engine/
-│   ├── song.py                      # the Song class
-│   ├── singly_linked_playlist.py    # node + singly linked playlist
-│   └── doubly_linked_playlist.py    # node + doubly linked playlist
+│   ├── song.py                              # the Song class
+│   ├── singly_linked_playlist.py            # node + singly linked playlist
+│   ├── doubly_linked_playlist.py            # node + doubly linked playlist
+│   └── circular_singly_linked_playlist.py   # node + circular singly linked playlist
 ├── tests/
 │   ├── test_singly_linked_playlist.py
-│   └── test_doubly_linked_playlist.py
+│   ├── test_doubly_linked_playlist.py
+│   └── test_circular_singly_linked_playlist.py
 ├── demo_singly.py
 ├── demo_doubly.py
-└── README.md
+├── demo_circular.py
+└── README.md 
 ```
 
 ## How to run
